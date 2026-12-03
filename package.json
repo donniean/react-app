@@ -66,7 +66,7 @@
     "react-dom": "19.3.1",
     "react-error-boundary": "6.1.6",
     "react-i18next": "18.0.3",
-    "tailwind-merge": "3.7.2"
+    "tailwind-merge": "3.7.3"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
@@ -79,17 +79,17 @@
     "@types/node": "26.6.11",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.3.0",
+    "@vitejs/plugin-react": "6.3.1",
     "@vitest/coverage-v8": "5.1.2",
     "@vitest/ui": "5.1.2",
     "autocorrect-node": "2.14.0",
-    "concurrently": "10.0.7",
-    "cspell": "10.6.0",
+    "concurrently": "10.1.0",
+    "cspell": "10.7.0",
     "eslint-plugin-i18next": "6.1.5",
     "html-validate": "11.24.0",
     "husky": "9.1.7",
     "i18next-cli": "1.96.1",
-    "knip": "6.49.0",
+    "knip": "6.50.0",
     "lint-staged": "17.6.3",
     "markdownlint-cli": "0.50.1",
     "meow": "14.1.0",
@@ -98,13 +98,13 @@
     "oxfmt": "0.81.0",
     "oxlint": "1.96.0",
     "oxlint-tsgolint": "7.0.2009",
-    "stylelint": "18.1.0",
+    "stylelint": "18.2.0",
     "stylelint-config-css-modules": "4.6.0",
     "stylelint-config-recess-order": "7.10.2",
     "stylelint-config-standard": "41.1.0",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "vite": "8.4.0",
+    "vite": "8.4.1",
     "vite-plugin-checker": "1.1.0",
     "vite-plugin-svgr": "5.2.0",
     "vitest": "5.1.2",
@@ -113,5 +113,5 @@
   "engines": {
     "node": ">=26.0.0 <27.0.0"
   },
-  "packageManager": "pnpm@12.25.1"
+  "packageManager": "pnpm@12.26.0"
 }

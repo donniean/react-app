@@ -86,7 +86,7 @@
     "concurrently": "10.1.0",
     "cspell": "10.7.0",
     "eslint-plugin-i18next": "6.1.5",
-    "html-validate": "11.24.0",
+    "html-validate": "11.25.0",
     "husky": "9.1.7",
     "i18next-cli": "1.96.1",
     "knip": "6.50.0",

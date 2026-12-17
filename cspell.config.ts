@@ -25,11 +25,11 @@ export default defineConfig({
     // Git
     'signoff',
     // glossary
-    'MECE',
-    'SSOT',
     'cooldown',
+    'mece',
     'navs',
     'preid',
+    'ssot',
     // nginx
     'proxied',
     // npm

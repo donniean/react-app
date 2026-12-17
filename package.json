@@ -104,7 +104,7 @@
     "stylelint-config-standard": "41.1.0",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "vite": "8.4.3",
+    "vite": "8.4.4",
     "vite-plugin-checker": "1.1.0",
     "vite-plugin-svgr": "5.2.0",
     "vitest": "5.1.2",

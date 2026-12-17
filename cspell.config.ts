@@ -25,6 +25,8 @@ export default defineConfig({
     // Git
     'signoff',
     // glossary
+    'MECE',
+    'SSOT',
     'cooldown',
     'navs',
     'preid',

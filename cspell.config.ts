@@ -26,8 +26,10 @@ export default defineConfig({
     'signoff',
     // glossary
     'cooldown',
+    'mece',
     'navs',
     'preid',
+    'ssot',
     // nginx
     'proxied',
     // npm

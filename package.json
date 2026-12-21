@@ -65,7 +65,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-error-boundary": "6.1.7",
-    "react-i18next": "18.0.3",
+    "react-i18next": "18.0.4",
     "tailwind-merge": "3.7.3"
   },
   "devDependencies": {
@@ -89,7 +89,7 @@
     "html-validate": "11.29.0",
     "husky": "9.1.7",
     "i18next-cli": "1.99.1",
-    "knip": "6.56.2",
+    "knip": "6.57.0",
     "lint-staged": "17.7.0",
     "markdownlint-cli": "0.50.1",
     "meow": "14.1.0",

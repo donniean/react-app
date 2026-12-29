@@ -54,8 +54,8 @@
     "typecheck": "tsc --build --clean && tsc --build"
   },
   "dependencies": {
-    "@tanstack/react-query": "5.108.10",
-    "@tanstack/react-query-devtools": "5.108.10",
+    "@tanstack/react-query": "5.109.0",
+    "@tanstack/react-query-devtools": "5.109.0",
     "@tanstack/react-router": "1.172.1",
     "@tanstack/react-router-devtools": "1.167.7",
     "clsx": "2.1.1",
@@ -73,7 +73,7 @@
     "@commitlint/config-conventional": "21.3.0",
     "@commitlint/types": "21.3.0",
     "@tailwindcss/vite": "4.3.5",
-    "@tanstack/eslint-plugin-query": "5.108.10",
+    "@tanstack/eslint-plugin-query": "5.109.0",
     "@tanstack/eslint-plugin-router": "1.163.1",
     "@tanstack/router-plugin": "1.170.3",
     "@types/node": "26.6.12",
@@ -89,7 +89,7 @@
     "html-validate": "11.30.0",
     "husky": "9.1.7",
     "i18next-cli": "1.100.0",
-    "knip": "6.58.0",
+    "knip": "6.59.0",
     "lint-staged": "17.7.1",
     "markdownlint-cli": "0.50.1",
     "meow": "14.1.0",
